@@ -1,2 +1,5 @@
 # aether-store
-Lightweight Python utilities and helpers (aether-store)
+
+Lightweight `Python` utilities maintained by @synthfoxhq.
+
+- Focus: Automating infrastructure so deployments feel uneventful.
